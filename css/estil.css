@@ -1,0 +1,115 @@
+
+:root {
+    --color-primari-taronja: #F7931A; 
+    --color-fons-fosc: #1a1a1a;       
+    --color-fons-clar: #ffffff;
+    --color-text-principal: #333333;
+    --color-text-blanc: #ffffff;
+    --font-principal: 'Arial', sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-principal);
+    color: var(--color-text-principal);
+    line-height: 1.6;
+}
+
+.contenidor-general {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+/* ENCAPÇALAMENT I NAVEGACIÓ (*/
+#encapçalament-principal {
+    background-color: var(--color-fons-fosc);
+    color: var(--color-text-blanc);
+    padding: 20px 0;
+    border-bottom: 5px solid var(--color-primari-taronja);
+}
+
+.titol-principal-lloc {
+    margin: 0;
+    color: var(--color-primari-taronja);
+    font-size: 2.5rem;
+}
+
+.eslogan-lloc {
+    margin: 5px 0 20px 0;
+    font-style: italic;
+    opacity: 0.8;
+}
+
+/* --- MENÚ DE NAVEGACIÓ  --- */
+.llista-navegacio {
+    display: flex;              
+    justify-content: center;   
+    gap: 20px;                  
+    list-style: none;           
+    padding: 0;
+    margin: 0;
+    flex-wrap: wrap;           
+}
+
+.enllaç-navegacio {
+    text-decoration: none;
+    color: var(--color-text-blanc);
+    font-weight: bold;
+    padding: 10px 15px;
+    transition: color 0.3s ease;
+}
+
+.enllaç-navegacio:hover {
+    color: var(--color-primari-taronja);
+}
+
+.enllaç-navegacio.actiu {
+    border-bottom: 2px solid var(--color-primari-taronja);
+}
+
+/* PEU DE PÀGINA (FOOTER) */
+#peu-de-pagina {
+    background-color: var(--color-fons-fosc);
+    color: var(--color-text-blanc);
+    padding: 40px 0 20px 0;
+    margin-top: 50px;
+}
+
+.columnes-peu-pagina {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.columna-info, .columna-contacte, .columna-bitcoin {
+    flex: 1;
+    min-width: 250px;
+    padding: 10px;
+}
+
+.titol-peu, .subtitol-peu {
+    color: var(--color-primari-taronja);
+    border-bottom: 1px solid #444;
+    padding-bottom: 10px;
+}
+
+.adreça-crypto {
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+    word-break: break-all; 
+    background-color: #333;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+.copyright-peu {
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}

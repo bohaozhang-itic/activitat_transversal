@@ -1,0 +1,149 @@
+
+/* BENVINGUDA */
+#seccio-benvinguda {
+    background-color: #fff3e0;
+    padding: 60px 20px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+@media (min-width: 768px) {
+    #seccio-benvinguda {
+        flex-direction: row;
+        justify-content: center;
+    }
+    
+    .contenidor-text-benvinguda {
+        width: 50%;
+        text-align: left;
+    }
+    
+    .contenidor-imatge-benvinguda {
+        width: 20%;
+        margin-left: -10%;
+    }
+}
+
+.titol-seccio {
+    color: var(--color-fons-fosc);
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.subtitol-seccio {
+    color: var(--color-primari-taronja);
+    font-weight: normal;
+}
+
+.imatge-hero {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* --- BOTONS --- */
+.boto-crida-accio {
+    display: inline-block;
+    background-color: var(--color-primari-taronja);
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: transform 0.2s;
+}
+
+.boto-crida-accio:hover {
+    transform: scale(1.05); /*  zoom petit */
+    background-color: #e08516;
+}
+
+.boto-secundari {
+    display: inline-block;
+    border: 2px solid var(--color-primari-taronja);
+    color: var(--color-primari-taronja);
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: auto;
+}
+
+.boto-secundari:hover {
+    background-color: var(--color-primari-taronja);
+    color: white;
+}
+
+/* SECCIONS GENERALS  */
+.seccio-standard {
+    padding: 50px 0;
+}
+
+.seccio-fons-alternatiu {
+    background-color: #f9f9f9;
+    padding: 50px 0;
+}
+
+/* GRAELLA D'AVANTATGES */
+.graella-avantatges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.targeta-avantatge {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    flex: 1 1 300px; 
+    max-width: 350px;
+}
+
+.titol-avantatge {
+    color: var(--color-fons-fosc);
+}
+
+/* GRAELLA DE PRODUCTES */
+.graella-productes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.targeta-producte {
+   background: white;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    width: 280px;
+    transition: box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+    height: 100%; 
+}
+
+.targeta-producte:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.imatge-producte {
+    width: 100%;
+    height: 300px;
+    object-fit: cover; 
+    border-radius: 4px;
+}
+
+.preu-producte {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--color-primari-taronja);
+}
+

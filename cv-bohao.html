@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Bo Hao</title>
+    
+    <link rel="stylesheet" href="css/estil.css">
+    
+    <style>
+        .cv-container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 40px;
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-top: 10px solid var(--color-primari-taronja);
+        }
+
+        .cv-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .cv-section {
+            margin-bottom: 40px;
+        }
+
+        .cv-section h2 {
+            border-left: 5px solid var(--color-primari-taronja);
+            padding-left: 15px;
+            color: #1a1a1a;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #1a1a1a;
+            color: white;
+        }
+
+        caption {
+            caption-side: bottom;
+            padding: 10px;
+            font-style: italic;
+            color: #666;
+        }
+
+        tr:nth-child(even) {background-color: #f2f2f2;}
+    </style>
+</head>
+<body>
+
+    <nav id="navegacio-principal">
+        <ul class="llista-navegacio">
+            <li class="element-llista"><a href="nosaltres.html" class="enllaç-navegacio">⬅ Tornar a l'Equip</a></li>
+        </ul>
+    </nav>
+
+    <main class="cv-container">
+        
+        <div class="cv-header">
+            <h1>Currículum Vitae</h1>
+            <h2>Bo Hao Zhang</h2>
+            <p>Nutricionista Esportiu & Analista Crypto</p>
+        </div>
+
+        <!-- SECCIÓ: SOBRE MI -->
+        <section class="cv-section">
+            <h2>Sobre mi</h2>
+            <p>Expert en nutrició d'alt rendiment i entusiasta de l'economia digital. La meva passió és optimitzar el cos humà mitjançant la ciència dels aliments i protegir el patrimoni mitjançant Bitcoin. Crec en la sobirania alimentària i financera.</p>
+        </section>
+
+        <!-- SECCIÓ: ESTUDIS-->
+        <section class="cv-section">
+            <h2>Formació Acadèmica</h2>
+            <table>
+                <caption>Trajectòria educativa especialitzada en salut.</caption>
+                <thead>
+                    <tr>
+                        <th>Any</th>
+                        <th>Títol / Certificació</th>
+                        <th>Centre</th>
+                        <th>Localitat</th>
+                        <th>Nota Mitjana</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2021-2025</td>
+                        <td>Grau en Nutrició Humana i Dietètica</td>
+                        <td>Universitat de Barcelona</td>
+                        <td>Barcelona</td>
+                        <td>En curs</td>
+                    </tr>
+                    <tr>
+                        <td>2019-2021</td>
+                        <td>CFGS Dietètica</td>
+                        <td>Institut Roger de Llúria</td>
+                        <td>Barcelona</td>
+                        <td>9.0</td>
+                    </tr>
+                    <tr>
+                        <!-- ROWSPAN -->
+                        <td rowspan="2">2018</td>
+                        <td>Curs de Suplementació Esportiva</td>
+                        <td>NSCA Spain</td>
+                        <td>Madrid</td>
+                        <td>Apte</td>
+                    </tr>
+                    <tr>
+                        <td>Certificat en Antropometria ISAK 1</td>
+                        <td>INEFC</td>
+                        <td>Barcelona</td>
+                        <td>Excel·lent</td>
+                    </tr>
+                    <tr>
+                        <td>2017</td>
+                        <!-- COLSPAN -->
+                        <td colspan="2" style="text-align:center; font-weight:bold;">Batxillerat Ciències de la Salut</td>
+                        <td>Institut Menéndez y Pelayo</td>
+                        <td>7.8</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- SECCIÓ: PROJECTES  -->
+        <section class="cv-section">
+            <h2>Experiència i Projectes</h2>
+            <table>
+                <caption>Projectes professionals i col·laboracions.</caption>
+                <thead>
+                    <tr>
+                        <th>Projecte</th>
+                        <th>Àrea</th>
+                        <th>Descripció i Rol</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>BitProtein Formules</strong></td>
+                        <td>I+D Nutricional</td>
+                        <td>Disseny de la composició dels suplements de la marca.</td>
+                    </tr>
+                    <tr>
+                        <!-- ROWSPAN -->
+                        <td rowspan="2">Club Esportiu Europa</td>
+                        <td>Assessorament Dietètic</td>
+                        <td>Planificació de menús per al primer equip.</td>
+                    </tr>
+                    <tr>
+                        <td>Control de Rendiment</td>
+                        <td>Seguiment de la composició corporal dels jugadors.</td>
+                    </tr>
+                    <tr>
+                        <td>CryptoMacros Blog</td>
+                        <td>Creació de Contingut</td>
+                        <td>Blog personal sobre l'impacte de la dieta en el trading.</td>
+                    </tr>
+                    <tr>
+                        <td>Consultoria Privada</td>
+                        <td>Autònom</td>
+                        <td>Sessions 1 a 1 per a atletes de CrossFit.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+</body>
+</html>

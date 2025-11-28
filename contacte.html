@@ -1,0 +1,178 @@
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BitProtein - Verificar Pagament</title>
+    
+   
+    <link rel="stylesheet" href="css/estil.css">
+    <link rel="stylesheet" href="css/contacte.css">
+</head>
+
+<body>
+
+    <!-- ENCAPÇALAMENT PRINCIPAL -->
+    <header id="encapçalament-principal">
+        <div class="contenidor-general">
+            <div class="identitat-lloc-web">
+                <h1 class="titol-principal-lloc">BitProtein</h1>
+                <p class="eslogan-lloc">Fitness meets Bitcoin</p>
+            </div>
+
+            <nav id="navegacio-principal">
+                <ul class="llista-navegacio">
+                    <li class="element-llista"><a href="index.html" class="enllaç-navegacio">Inici</a></li>
+                    <li class="element-llista"><a href="productes.html" class="enllaç-navegacio">Productes</a></li>
+                    <li class="element-llista"><a href="analisis.html" class="enllaç-navegacio">Anàlisi</a></li>
+                    <li class="element-llista"><a href="galeria.html" class="enllaç-navegacio">Gimnàs</a></li>
+                    <li class="element-llista"><a href="bitcoin.html" class="enllaç-navegacio">Bitcoin</a></li>
+                    <li class="element-llista"><a href="nosaltres.html" class="enllaç-navegacio">Nosaltres</a></li>
+                    <li class="element-llista"><a href="contacte.html" class="enllaç-navegacio actiu">Contacte</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTINGUT PRINCIPAL -->
+    <main>
+        
+        <section class="seccio-titol-contacte">
+            <div class="contenidor-general">
+                <h2 class="titol-seccio">Verificació de Comanda</h2>
+                <p>Introdueix el Hash de la teva transacció Bitcoin per confirmar l'enviament.</p>
+            </div>
+        </section>
+
+        <!-- SECCIÓ FORMULARI -->
+        <section id="seccio-formulari" class="seccio-standard">
+            <div class="contenidor-general">
+                
+                <form action="enviat.html" method="GET" class="formulari-bitcoin" target="_blank">
+                    
+                    <!-- GRUP 1: Dades de la Transacció -->
+                    <fieldset class="grup-camps">
+                        <legend>Dades de la Blockchain</legend>
+                        
+                        <!-- TEXT CURT -->
+                        <div class="camp-formulari">
+                            <label for="hash-tx">Hash de Transacció (TxID): <span class="obligatori">*</span></label>
+                            <input type="text" id="hash-tx" name="txid" placeholder="Ex: 3a1b2c..." required class="input-text-bitcoin">
+                            <p class="nota-camp">Copia l'ID de la teva wallet.</p>
+                        </div>
+
+                        <!-- NUMÈRIC -->
+                        <div class="camp-formulari">
+                            <label for="import-btc">Import Enviat (BTC): <span class="obligatori">*</span></label>
+                            <input type="number" id="import-btc" name="amount" step="0.00000001" min="0" placeholder="0.00000000" required>
+                        </div>
+
+                        <!-- EMAIL -->
+                        <div class="camp-formulari">
+                            <label for="email-contacte">Correu Electrònic: <span class="obligatori">*</span></label>
+                            <input type="email" id="email-contacte" name="email" placeholder="el-teu@correu.com" required>
+                        </div>
+                    </fieldset>
+
+                    <!-- GRUP 2: Detalls de la Comanda -->
+                    <fieldset class="grup-camps">
+                        <legend>Detalls del Producte</legend>
+
+                        <div class="camp-formulari">
+                            <label for="seleccio-producte">Producte Comprat:</label>
+                            <select id="seleccio-producte" name="producte">
+                                <option value="proteina" selected>Proteïna Whey (0.0015 ₿)</option>
+                                <option value="creatina">Creatina Monohidrat (0.0008 ₿)</option>
+                                <option value="preworkout">Pre-Workout (0.0012 ₿)</option>
+                                <option value="vitamines">Multivitamínic (0.0005 ₿)</option>
+                                <option value="bcaa">BCAA (0.0009 ₿)</option>
+                            </select>
+                        </div>
+
+                        <!-- CAMP: RADIOBUTTONS -->
+                        <div class="camp-formulari">
+                            <p class="titol-camp-radio">Prioritat de Xarxa usada (Fee):</p>
+                            
+                            <div class="opcio-radio">
+                                <input type="radio" id="fee-low" name="fee" value="low">
+                                <label for="fee-low">Baixa (Lenta)</label>
+                            </div>
+
+                            <div class="opcio-radio">
+                                <input type="radio" id="fee-mid" name="fee" value="medium" checked> <!-- Marcat per defecte -->
+                                <label for="fee-mid">Mitjana (Standard)</label>
+                            </div>
+
+                            <div class="opcio-radio">
+                                <input type="radio" id="fee-high" name="fee" value="high">
+                                <label for="fee-high">Alta (Ràpida)</label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- GRUP 3: Confirmacions i Missatge -->
+                    <fieldset class="grup-camps">
+                        <legend>Validació Final</legend>
+
+                        <!-- CAMP: TEXTAREA -->
+                        <div class="camp-formulari">
+                            <label for="missatge-extra">Notes addicionals:</label>
+                            <textarea id="missatge-extra" name="missatge" rows="4" placeholder="Indica aquí si vols instruccions especials d'entrega..."></textarea>
+                        </div>
+
+                        <!-- CAMP: CHECKBOXS -->
+                        <div class="camp-formulari">
+                            <div class="opcio-checkbox">
+                                <input type="checkbox" id="check-address" name="validacio" value="address" checked> <!-- Marcat per defecte -->
+                                <label for="check-address">He verificat que l'adreça Bitcoin de destí és correcta.</label>
+                            </div>
+
+                            <div class="opcio-checkbox">
+                                <input type="checkbox" id="check-amount" name="validacio" value="amount">
+                                <label for="check-amount">Confirmo que l'import enviat inclou les comissions de mineria.</label>
+                            </div>
+
+                            <div class="opcio-checkbox">
+                                <input type="checkbox" id="check-terms" name="validacio" value="terms" required>
+                                <label for="check-terms">Accepto la política de privacitat i termes de compra.</label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- BOTÓ D'ENVIAMENT -->
+                    <div class="contenidor-boto">
+                        <button type="submit" class="boto-enviar">🚀 Verificar Transacció</button>
+                    </div>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PEU DE PÀGINA -->
+    <footer id="peu-de-pagina">
+        <div class="contenidor-general">
+            <div class="columnes-peu-pagina">
+                <div class="columna-info">
+                    <h3 class="titol-peu">BitProtein</h3>
+                    <p>La teva botiga de suplements amb Bitcoin.</p>
+                </div>
+                <div class="columna-contacte">
+                    <h4 class="subtitol-peu">Contacte</h4>
+                    <p>Email: info@bitprotein.com</p>
+                    <p>Tel: +34 123 456 789</p>
+                </div>
+                <div class="columna-bitcoin">
+                    <h4 class="subtitol-peu">Adreça Bitcoin</h4>
+                    <p class="adreça-crypto">bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4</p>
+                </div>
+            </div>
+            <div class="copyright-peu">
+                <p>© 2025 BitProtein - Tots els drets reservats.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

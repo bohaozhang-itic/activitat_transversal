@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Elias</title>
+    <link rel="stylesheet" href="css/estil.css">
+    
+    <style>
+        .cv-container {
+            max-width: 900px;
+            margin: 40px auto; 
+            padding: 40px;
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-top: 10px solid var(--color-primari-taronja);
+        }
+
+        .cv-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .cv-section {
+            margin-bottom: 40px;
+        }
+
+        .cv-section h2 {
+            border-left: 5px solid var(--color-primari-taronja);
+            padding-left: 15px;
+            color: #1a1a1a;
+        }
+
+        /* ESTILS DE TAULES  */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #1a1a1a;
+            color: white;
+        }
+
+        caption {
+            caption-side: bottom;
+            padding: 10px;
+            font-style: italic;
+            color: #666;
+        }
+
+        /* Ressaltar files */
+        tr:nth-child(even) {background-color: #f2f2f2;}
+    </style>
+</head>
+<body>
+
+    <nav id="navegacio-principal">
+        <ul class="llista-navegacio">
+            <li class="element-llista"><a href="nosaltres.html" class="enllaç-navegacio">⬅ Tornar a l'Equip</a></li>
+        </ul>
+    </nav>
+
+    <main class="cv-container">
+        
+        <div class="cv-header">
+            <h1>Currículum Vitae</h1>
+            <h2>Elias Chrichem Serroukh</h2>
+            <p>Especialista en Web & Blockchain</p>
+        </div>
+
+        <!-- SECCIÓ: SOBRE MI -->
+        <section class="cv-section">
+            <h2>Sobre mi</h2>
+            <p>Sóc un desenvolupador apassionat per la tecnologia descentralitzada i l'esport. Amb experiència en HTML5, CSS3 i gestió de nodes Bitcoin. El meu objectiu és fusionar la salut financera amb la salut física.</p>
+        </section>
+
+        <!-- SECCIÓ: ESTUDIS -->
+        <section class="cv-section">
+            <h2>Formació Acadèmica</h2>
+            <table>
+                <caption>Historial acadèmic complet i certificacions.</caption>
+                <thead>
+                    <tr>
+                        <th>Any</th>
+                        <th>Títol / Certificació</th>
+                        <th>Centre</th>
+                        <th>Localitat</th>
+                        <th>Nota Mitjana</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2023-2025</td>
+                        <td>CFGS Administració de Sistemes Informàtics en Xarxa</td>
+                        <td>Institut TIC de Barcelona</td>
+                        <td>Barcelona</td>
+                        <td>En curs</td>
+                    </tr>
+                    <tr>
+                        <td>2021-2023</td>
+                        <td>Batxillerat Tecnològic</td>
+                        <td>Institut Joan Fuster</td>
+                        <td>Barcelona</td>
+                        <td>8.5</td>
+                    </tr>
+                    <tr>
+                        <td>2022</td>
+                        <!-- COLSPAN -->
+                        <td colspan="2" style="text-align:center; font-weight:bold;">Curs Intensiu Python & Blockchain</td>
+                        <td>Online</td>
+                        <td>Apte</td>
+                    </tr>
+                    <tr>
+                        <!-- ROWSPAN -->
+                        <td rowspan="2">2020</td>
+                        <td>Certificat First Certificate English (B2)</td>
+                        <td>Cambridge School</td>
+                        <td>Barcelona</td>
+                        <td>Grade B</td>
+                    </tr>
+                    <tr>
+                        <td>Monitor de Lleure</td>
+                        <td>Escola Lliure</td>
+                        <td>Barcelona</td>
+                        <td>Apte</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- SECCIÓ: PROJECTES  -->
+        <section class="cv-section">
+            <h2>Experiència i Projectes</h2>
+            <table>
+                <caption>Projectes destacats realitzats durant la formació.</caption>
+                <thead>
+                    <tr>
+                        <th>Projecte</th>
+                        <th>Tecnologies Utilitzades</th>
+                        <th>Descripció i Rol</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>BitProtein Web</strong></td>
+                        <td>HTML5, CSS3, Flexbox</td>
+                        <td>Desenvolupament frontend d'una botiga online de suplements.</td>
+                    </tr>
+                    <tr>
+                        <td>Gestor de Tasques</td>
+                        <td>Java, Swing, MySQL</td>
+                        <td>Aplicació d'escriptori per gestionar tasques d'equip.</td>
+                    </tr>
+                    <tr>
+                        <!-- ROWSPAN -->
+                        <td rowspan="2">Hackathon 2024</td>
+                        <td>Python (Django)</td>
+                        <td>Backend API per a sistema de reserves.</td>
+                    </tr>
+                    <tr>
+                        <td>React JS</td>
+                        <td>Panell d'administració (Frontend).</td>
+                    </tr>
+                    <tr>
+                        <td>Portfolio Personal</td>
+                        <td>HTML, Sass</td>
+                        <td>Web personal per mostrar projectes i CV online.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+</body>
+</html>

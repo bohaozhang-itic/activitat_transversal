@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BitProtein - L'Equip</title>
+    
+    <link rel="stylesheet" href="css/estil.css">
+
+
+    <style>
+        .seccio-equip {
+            padding: 50px 20px;
+            background-color: #fff;
+            text-align: center;
+        }
+
+        .contenidor-membres {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .targeta-membre {
+            width: 300px;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .targeta-membre:hover {
+            transform: translateY(-10px);
+        }
+
+        .rol-membre {
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            display: block;
+        }
+        
+        .bio-curta {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header id="encapçalament-principal">
+        <div class="contenidor-general">
+            <div class="identitat-lloc-web">
+                <h1 class="titol-principal-lloc">BitProtein</h1>
+                <p class="eslogan-lloc">Fitness meets Bitcoin</p>
+            </div>
+            <nav id="navegacio-principal">
+                <ul class="llista-navegacio">
+                    <li class="element-llista"><a href="index.html" class="enllaç-navegacio">Inici</a></li>
+                    <li class="element-llista"><a href="productes.html" class="enllaç-navegacio">Productes</a></li>
+                    <li class="element-llista"><a href="analisis.html" class="enllaç-navegacio">Anàlisi</a></li>
+                    <li class="element-llista"><a href="galeria.html" class="enllaç-navegacio">Gimnàs</a></li>
+                    <li class="element-llista"><a href="bitcoin.html" class="enllaç-navegacio">Bitcoin</a></li>
+                    <li class="element-llista"><a href="nosaltres.html" class="enllaç-navegacio actiu">Nosaltres</a></li>
+                    <li class="element-llista"><a href="contacte.html" class="enllaç-navegacio">Contacte</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="seccio-equip">
+            <h2 style="color: #F7931A; border-bottom: 2px dashed #F7931A; display: inline-block; padding-bottom: 10px;">
+                Qui som els Nodes de BitProtein?
+            </h2>
+            
+            <p>Som dos apassionats de la tecnologia i l'esport que volem canviar el món.</p>
+
+            <div class="contenidor-membres">
+                
+                <!-- MORO -->
+                <article class="targeta-membre" style="border: 2px solid #1a1a1a; background-color: #fafafa;">
+                    <div class="foto-membre">
+                        <img src="img/nosaltres/elias.png" alt="Foto Membre 1" 
+                             style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 4px solid #F7931A;">
+                    </div>
+                    
+                    <h3>Elias Chrichem Serroukh</h3>
+                    <span class="rol-membre" style="color: #F7931A;">CEO & Founder</span>
+                    <p class="bio-curta">"Vaig descobrir Bitcoin el 2017 i el gimnàs el 2018. La millor combinació."</p>
+                    
+                    <a href="cv-elias.html" target="_blank" 
+                       style="background-color: #1a1a1a; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold;">
+                       Veure Currículum Vitae 📄
+                    </a>
+                </article>
+
+                <!-- CHINO -->
+                <article class="targeta-membre" style="border: 2px solid #1a1a1a; background-color: #fafafa;">
+                    <div class="foto-membre">
+                        <img src="img/nosaltres/bohao.png" alt="Foto Membre 2" 
+                             style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 4px solid #F7931A;">
+                    </div>
+                    
+                    <h3>Bo Hao Zhang</h3>
+                    <span class="rol-membre" style="color: #F7931A;">Head of Nutrition</span>
+                    <p class="bio-curta">"Expert en macros i en blockchain. T'ajudo a optimitzar el teu rendiment."</p>
+                    
+                    <a href="cv-bohao.html" target="_blank" 
+                       style="background-color: #1a1a1a; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold;">
+                       Veure Currículum Vitae 📄
+                    </a>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- PEU DE PÀGINA COMPLERT -->
+    <footer id="peu-de-pagina">
+        <div class="contenidor-general">
+            <div class="columnes-peu-pagina">
+                
+                <div class="columna-info">
+                    <h3 class="titol-peu">BitProtein</h3>
+                    <p>La teva botiga de suplements amb Bitcoin.</p>
+                </div>
+
+                <div class="columna-contacte">
+                    <h4 class="subtitol-peu">Contacte</h4>
+                    <p>Email: info@bitprotein.com</p>
+                    <p>Tel: +34 123 456 789</p>
+                </div>
+
+                <div class="columna-bitcoin">
+                    <h4 class="subtitol-peu">Adreça Bitcoin</h4>
+                    <p class="adreça-crypto">bc1qdfrs2vlm8573ng43vgfssqx6u6vw6cm28w3h27</p>
+                </div>
+            </div>
+
+            <div class="copyright-peu">
+                <p>© 2025 BitProtein - Tots els drets reservats.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

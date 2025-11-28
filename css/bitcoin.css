@@ -1,0 +1,99 @@
+
+.seccio-titol-bitcoin {
+    background-color: var(--color-fons-fosc);
+    color: white;
+    padding: 50px 0;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.titol-seccio {
+    color: var(--color-primari-taronja);
+}
+
+/* --- ESTRUCTURA DE COLUMNS Flexbox --- */
+.contenidor-bitcoin-flex {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 40px;       
+    align-items: flex-start; 
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+/* Columna Esquerra ------- Text Principal */
+.columna-principal {
+    flex: 2; 
+    min-width: 300px;
+}
+
+/* Columna Dreta  */
+.barra-lateral {
+    flex: 1; 
+    min-width: 250px;
+}
+
+/* --- CONTINGUT --- */
+.article-bitcoin {
+    margin-bottom: 40px;
+}
+
+.article-bitcoin h3 {
+    color: var(--color-fons-fosc);
+    border-bottom: 2px solid var(--color-primari-taronja);
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.llista-avantatges li {
+    margin-bottom: 10px;
+    list-style-type: square; 
+}
+
+.passos-pagament li {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* --- ESTILS DE LA BARRA LATERAL  */
+.caixa-lateral {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border-left: 4px solid #ccc;
+}
+
+/* Caixa destacada - wallet */
+.caixa-destacada {
+    background-color: #fff3e0; 
+    border-left-color: var(--color-primari-taronja);
+    text-align: center;
+}
+
+.caixa-destacada h4 {
+    color: var(--color-primari-taronja);
+    margin-top: 0;
+}
+
+/* Codi QR */
+.contenidor-qr {
+    background-color: white;
+    padding: 10px;
+    border: 1px solid #ddd;
+    display: inline-block;
+    margin: 10px 0;
+}
+
+.imatge-qr {
+    width: 150px;
+    height: 150px;
+    display: block;
+}
+
+.text-wallet-petita {
+    font-family: 'Courier New', monospace;
+    font-size: 0.7rem;
+    word-break: break-all;
+    color: #555;
+}

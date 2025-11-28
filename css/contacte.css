@@ -1,0 +1,130 @@
+
+
+.seccio-titol-contacte {
+    background-color: var(--color-fons-fosc);
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 3px solid var(--color-primari-taronja);
+}
+
+/* --- ESTILS DEL FORMULARI --- */
+.formulari-bitcoin {
+    max-width: 700px;
+    margin: 0 auto; /* Centrat horitzontal */
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Fieldset  */
+.grup-camps {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    margin-bottom: 25px;
+    background-color: #fcfcfc;
+}
+
+.grup-camps legend {
+    font-weight: bold;
+    color: var(--color-primari-taronja);
+    padding: 0 10px;
+    font-size: 1.1rem;
+}
+
+.camp-formulari {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.camp-formulari label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: var(--color-fons-fosc);
+}
+
+.obligatori {
+    color: red;
+}
+
+/* Text, email, number, select, textarea */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+    width: 100%; 
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    box-sizing: border-box; 
+    font-family: var(--font-principal);
+}
+
+/* Focus */
+input:focus, select:focus, textarea:focus {
+    border-color: var(--color-primari-taronja);
+    outline: none;
+    box-shadow: 0 0 5px rgba(247, 147, 26, 0.3);
+}
+
+.input-text-bitcoin {
+    font-family: 'Courier New', monospace; /*  Hash */
+    letter-spacing: -0.5px;
+}
+
+.nota-camp {
+    font-size: 0.8rem;
+    color: #666;
+    margin-top: 5px;
+    margin-bottom: 0;
+}
+
+/* Checkbox i Radio */
+.opcio-radio, .opcio-checkbox {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.opcio-radio input, .opcio-checkbox input {
+    width: auto; 
+    cursor: pointer;
+    accent-color: var(--color-primari-taronja); 
+}
+
+.opcio-radio label, .opcio-checkbox label {
+    margin-bottom: 0;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+/* Botó d'Enviar */
+.contenidor-boto {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.boto-enviar {
+    background-color: var(--color-primari-taronja);
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.boto-enviar:hover {
+    background-color: #e08516;
+    transform: translateY(-2px);
+}

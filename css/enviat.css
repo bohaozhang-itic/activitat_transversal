@@ -1,0 +1,55 @@
+
+
+.pantalla-confirmacio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh; 
+    background-color: #f9f9f9;
+    padding: 20px;
+}
+
+.caixa-confirmacio {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 500px;
+    border-top: 10px solid var(--color-primari-taronja);
+}
+
+.icona-exit {
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.titol-confirmacio {
+    color: var(--color-fons-fosc);
+    margin-bottom: 15px;
+}
+
+.detalls-confirmacio {
+    background-color: #fff3e0;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+    color: #555;
+}
+
+/* Botó Tornar */
+.boto-tornar {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: var(--color-fons-fosc);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.boto-tornar:hover {
+    background-color: var(--color-primari-taronja);
+}
